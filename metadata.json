@@ -1,0 +1,6 @@
+{
+  "name": "Weaves Factory Outlet",
+  "description": "Premium men's wear storefront in Faisalabad, Pakistan — shirts, polo shirts, kurtas, t-shirts, jackets, and jeans with free delivery all over Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
